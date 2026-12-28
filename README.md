@@ -26,3 +26,19 @@ In case you find this work useful, please cite it as
  location = {Pittsburgh, Pennsylvania},
 }  
 ```
+
+## Dataset files in this checkout
+
+| Dataset | Tasks | Sets |
+| --- | ---: | ---: |
+| [PandasEval1.json](datasets/PandasEval1.json) | 68 | 68 |
+| [PandasEval2.json](datasets/PandasEval2.json) | 21 | 94 |
+
+Each task contains a `sets` object, with per-set `queries`, `ios`, and `solutions` fields. The files are valid JSON in this branch and can be inspected without executing the stored Python snippets:
+
+```sh
+python3 -m json.tool datasets/PandasEval1.json > /dev/null
+python3 -m json.tool datasets/PandasEval2.json > /dev/null
+```
+
+The fork distributes data and documentation only; no model training implementation or executable evaluator is included. Code snippets are dataset content and have not been executed.
